@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Louisiana
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Louisiana, United States, which global-law reads at `united-states/louisiana-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Louisiana, United States, which global-law reads at `united-states/louisiana/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Louisiana in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 115,501 decisions from 1881-01-01 to the end of the source (So.2d, So.3d, So., La. App., Teiss., Pelt., Gunby, McGl.).
